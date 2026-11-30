@@ -1,0 +1,609 @@
+{
+  "profiles": {
+    "pw_mx39qu0e_rnfir": {
+      "id": "pw_mx39qu0e_rnfir",
+      "name": "Explorador_nfir",
+      "level": 3,
+      "xp": 189,
+      "coins": 909,
+      "avatar": {
+        "basePreset": "leo_star",
+        "skinColor": "#FAD4B8",
+        "hairStyle": "cap_tuft",
+        "hairColor": "#A16E4B",
+        "topStyle": "hoodie",
+        "topColor": "#1E222D",
+        "topEmblem": "star",
+        "bottomStyle": "baggy_cargo",
+        "bottomColor": "#232834",
+        "shoeColor": "#F8FAFC",
+        "accessory": "none",
+        "expression": "happy"
+      },
+      "ownedItems": [
+        "leo_star",
+        "maya_bow",
+        "noah_crown",
+        "chloe_beats"
+      ],
+      "fishInventory": [
+        {
+          "id": "fish_1796043998490_v69k",
+          "speciesId": "tetra_coral",
+          "name": "Tetra Coral",
+          "rarity": "Comum",
+          "weightKg": 0.97,
+          "valueCoins": 26,
+          "caughtAt": 1796043998490
+        },
+        {
+          "id": "fish_1796043998470_2y9k",
+          "speciesId": "carp_sky",
+          "name": "Carpa Celeste",
+          "rarity": "Comum",
+          "weightKg": 0.81,
+          "valueCoins": 21,
+          "caughtAt": 1796043998470
+        },
+        {
+          "id": "fish_1796043998447_s8yr",
+          "speciesId": "tetra_coral",
+          "name": "Tetra Coral",
+          "rarity": "Comum",
+          "weightKg": 0.53,
+          "valueCoins": 24,
+          "caughtAt": 1796043998447
+        },
+        {
+          "id": "fish_1796043998438_qpev",
+          "speciesId": "carp_sky",
+          "name": "Carpa Celeste",
+          "rarity": "Comum",
+          "weightKg": 1.51,
+          "valueCoins": 24,
+          "caughtAt": 1796043998438
+        },
+        {
+          "id": "fish_1796043998435_fzg5",
+          "speciesId": "tetra_coral",
+          "name": "Tetra Coral",
+          "rarity": "Comum",
+          "weightKg": 0.78,
+          "valueCoins": 25,
+          "caughtAt": 1796043998435
+        },
+        {
+          "id": "fish_1796043997886_getr",
+          "speciesId": "perch_mint",
+          "name": "Perca Esmeralda",
+          "rarity": "Incomum",
+          "weightKg": 3.13,
+          "valueCoins": 53,
+          "caughtAt": 1796043997886
+        },
+        {
+          "id": "fish_1796043997809_1qz3",
+          "speciesId": "carp_sky",
+          "name": "Carpa Celeste",
+          "rarity": "Comum",
+          "weightKg": 0.71,
+          "valueCoins": 21,
+          "caughtAt": 1796043997809
+        },
+        {
+          "id": "fish_1796043997602_h0bf",
+          "speciesId": "tetra_coral",
+          "name": "Tetra Coral",
+          "rarity": "Comum",
+          "weightKg": 1.11,
+          "valueCoins": 26,
+          "caughtAt": 1796043997602
+        },
+        {
+          "id": "fish_1796043997593_d9kb",
+          "speciesId": "carp_sky",
+          "name": "Carpa Celeste",
+          "rarity": "Comum",
+          "weightKg": 1.84,
+          "valueCoins": 25,
+          "caughtAt": 1796043997593
+        },
+        {
+          "id": "fish_1796043997579_kwy9",
+          "speciesId": "tetra_coral",
+          "name": "Tetra Coral",
+          "rarity": "Comum",
+          "weightKg": 0.44,
+          "valueCoins": 24,
+          "caughtAt": 1796043997579
+        },
+        {
+          "id": "fish_1796043996178_raho",
+          "speciesId": "tetra_coral",
+          "name": "Tetra Coral",
+          "rarity": "Comum",
+          "weightKg": 0.67,
+          "valueCoins": 25,
+          "caughtAt": 1796043996178
+        },
+        {
+          "id": "fish_1796043996175_02o0",
+          "speciesId": "carp_sky",
+          "name": "Carpa Celeste",
+          "rarity": "Comum",
+          "weightKg": 0.78,
+          "valueCoins": 21,
+          "caughtAt": 1796043996175
+        },
+        {
+          "id": "fish_1796043996172_t5sx",
+          "speciesId": "carp_sky",
+          "name": "Carpa Celeste",
+          "rarity": "Comum",
+          "weightKg": 0.88,
+          "valueCoins": 22,
+          "caughtAt": 1796043996172
+        },
+        {
+          "id": "fish_1796043995390_snyv",
+          "speciesId": "tetra_coral",
+          "name": "Tetra Coral",
+          "rarity": "Comum",
+          "weightKg": 0.74,
+          "valueCoins": 25,
+          "caughtAt": 1796043995391
+        },
+        {
+          "id": "fish_1796043995389_it8y",
+          "speciesId": "tetra_coral",
+          "name": "Tetra Coral",
+          "rarity": "Comum",
+          "weightKg": 0.5,
+          "valueCoins": 24,
+          "caughtAt": 1796043995389
+        },
+        {
+          "id": "fish_1796043995387_3441",
+          "speciesId": "tetra_coral",
+          "name": "Tetra Coral",
+          "rarity": "Comum",
+          "weightKg": 0.4,
+          "valueCoins": 24,
+          "caughtAt": 1796043995387
+        },
+        {
+          "id": "fish_1796043995385_o8y5",
+          "speciesId": "tetra_coral",
+          "name": "Tetra Coral",
+          "rarity": "Comum",
+          "weightKg": 0.76,
+          "valueCoins": 25,
+          "caughtAt": 1796043995385
+        },
+        {
+          "id": "fish_1796043995383_1o3z",
+          "speciesId": "tetra_coral",
+          "name": "Tetra Coral",
+          "rarity": "Comum",
+          "weightKg": 0.52,
+          "valueCoins": 24,
+          "caughtAt": 1796043995383
+        }
+      ],
+      "friends": [],
+      "discoveredSecrets": []
+    },
+    "test_bot_1_1796045710836": {
+      "id": "test_bot_1_1796045710836",
+      "name": "Explorador_0836",
+      "level": 1,
+      "xp": 0,
+      "coins": 180,
+      "avatar": {
+        "basePreset": "leo_star",
+        "skinColor": "#FAD4B8",
+        "hairStyle": "curly_tuft",
+        "hairColor": "#5C3A28",
+        "topStyle": "hoodie",
+        "topColor": "#1E222D",
+        "topEmblem": "star",
+        "bottomStyle": "baggy_cargo",
+        "bottomColor": "#232834",
+        "shoeColor": "#F8FAFC",
+        "accessory": "none",
+        "expression": "happy"
+      },
+      "ownedItems": [
+        "leo_star",
+        "maya_bow",
+        "noah_crown",
+        "chloe_beats"
+      ],
+      "fishInventory": [],
+      "friends": [],
+      "discoveredSecrets": [],
+      "stats": {
+        "matchesPlayed": 0,
+        "wins": 0,
+        "teamWins": 0,
+        "bestStreak": 0,
+        "currentStreak": 0,
+        "totalMinigameCoins": 0
+      },
+      "matchHistory": []
+    },
+    "test_bot_2_1796045710836": {
+      "id": "test_bot_2_1796045710836",
+      "name": "Explorador_0836",
+      "level": 1,
+      "xp": 0,
+      "coins": 180,
+      "avatar": {
+        "basePreset": "leo_star",
+        "skinColor": "#FAD4B8",
+        "hairStyle": "curly_tuft",
+        "hairColor": "#5C3A28",
+        "topStyle": "hoodie",
+        "topColor": "#1E222D",
+        "topEmblem": "star",
+        "bottomStyle": "baggy_cargo",
+        "bottomColor": "#232834",
+        "shoeColor": "#F8FAFC",
+        "accessory": "none",
+        "expression": "happy"
+      },
+      "ownedItems": [
+        "leo_star",
+        "maya_bow",
+        "noah_crown",
+        "chloe_beats"
+      ],
+      "fishInventory": [],
+      "friends": [],
+      "discoveredSecrets": [],
+      "stats": {
+        "matchesPlayed": 0,
+        "wins": 0,
+        "teamWins": 0,
+        "bestStreak": 0,
+        "currentStreak": 0,
+        "totalMinigameCoins": 0
+      },
+      "matchHistory": []
+    },
+    "test_bot_3_1796045712458": {
+      "id": "test_bot_3_1796045712458",
+      "name": "Explorador_2458",
+      "level": 1,
+      "xp": 0,
+      "coins": 180,
+      "avatar": {
+        "basePreset": "leo_star",
+        "skinColor": "#FAD4B8",
+        "hairStyle": "curly_tuft",
+        "hairColor": "#5C3A28",
+        "topStyle": "hoodie",
+        "topColor": "#1E222D",
+        "topEmblem": "star",
+        "bottomStyle": "baggy_cargo",
+        "bottomColor": "#232834",
+        "shoeColor": "#F8FAFC",
+        "accessory": "none",
+        "expression": "happy"
+      },
+      "ownedItems": [
+        "leo_star",
+        "maya_bow",
+        "noah_crown",
+        "chloe_beats"
+      ],
+      "fishInventory": [],
+      "friends": [],
+      "discoveredSecrets": [],
+      "stats": {
+        "matchesPlayed": 0,
+        "wins": 0,
+        "teamWins": 0,
+        "bestStreak": 0,
+        "currentStreak": 0,
+        "totalMinigameCoins": 0
+      },
+      "matchHistory": []
+    },
+    "pw_mx36spnu_3dzll": {
+      "id": "pw_mx36spnu_3dzll",
+      "name": "Explorador_dzll",
+      "level": 1,
+      "xp": 0,
+      "coins": 180,
+      "avatar": {
+        "basePreset": "leo_star",
+        "skinColor": "#FAD4B8",
+        "hairStyle": "curly_tuft",
+        "hairColor": "#5C3A28",
+        "topStyle": "hoodie",
+        "topColor": "#1E222D",
+        "topEmblem": "star",
+        "bottomStyle": "baggy_cargo",
+        "bottomColor": "#232834",
+        "shoeColor": "#F8FAFC",
+        "accessory": "none",
+        "expression": "happy"
+      },
+      "ownedItems": [
+        "leo_star",
+        "maya_bow",
+        "noah_crown",
+        "chloe_beats"
+      ],
+      "fishInventory": [],
+      "friends": [],
+      "discoveredSecrets": [],
+      "stats": {
+        "matchesPlayed": 0,
+        "wins": 0,
+        "teamWins": 0,
+        "bestStreak": 0,
+        "currentStreak": 0,
+        "totalMinigameCoins": 0
+      },
+      "matchHistory": []
+    },
+    "pw_mx3v33oz_5vqiq": {
+      "id": "pw_mx3v33oz_5vqiq",
+      "name": "Explorador_vqiq",
+      "level": 1,
+      "xp": 0,
+      "coins": 180,
+      "avatar": {
+        "basePreset": "leo_star",
+        "skinColor": "#FAD4B8",
+        "hairStyle": "curly_tuft",
+        "hairColor": "#5C3A28",
+        "topStyle": "hoodie",
+        "topColor": "#1E222D",
+        "topEmblem": "star",
+        "bottomStyle": "baggy_cargo",
+        "bottomColor": "#232834",
+        "shoeColor": "#F8FAFC",
+        "accessory": "none",
+        "expression": "happy"
+      },
+      "ownedItems": [
+        "leo_star",
+        "maya_bow",
+        "noah_crown",
+        "chloe_beats"
+      ],
+      "fishInventory": [],
+      "friends": [],
+      "discoveredSecrets": [],
+      "stats": {
+        "matchesPlayed": 0,
+        "wins": 0,
+        "teamWins": 0,
+        "bestStreak": 0,
+        "currentStreak": 0,
+        "totalMinigameCoins": 0
+      },
+      "matchHistory": []
+    },
+    "pw_mx3v80kd_djwgb": {
+      "id": "pw_mx3v80kd_djwgb",
+      "name": "Explorador_jwgb",
+      "level": 1,
+      "xp": 0,
+      "coins": 180,
+      "avatar": {
+        "basePreset": "leo_star",
+        "skinColor": "#FAD4B8",
+        "hairStyle": "curly_tuft",
+        "hairColor": "#5C3A28",
+        "topStyle": "hoodie",
+        "topColor": "#1E222D",
+        "topEmblem": "star",
+        "bottomStyle": "baggy_cargo",
+        "bottomColor": "#232834",
+        "shoeColor": "#F8FAFC",
+        "accessory": "none",
+        "expression": "neutral"
+      },
+      "ownedItems": [
+        "leo_star",
+        "maya_bow",
+        "noah_crown",
+        "chloe_beats"
+      ],
+      "fishInventory": [],
+      "friends": [],
+      "discoveredSecrets": [],
+      "stats": {
+        "matchesPlayed": 0,
+        "wins": 0,
+        "teamWins": 0,
+        "bestStreak": 0,
+        "currentStreak": 0,
+        "totalMinigameCoins": 0
+      },
+      "matchHistory": []
+    },
+    "pw_mx3vbphj_5yyt3": {
+      "id": "pw_mx3vbphj_5yyt3",
+      "name": "Explorador_yyt3",
+      "level": 1,
+      "xp": 0,
+      "coins": 180,
+      "avatar": {
+        "basePreset": "leo_star",
+        "skinColor": "#FFE0C6",
+        "hairStyle": "curly_tuft",
+        "hairColor": "#66402B",
+        "topStyle": "hoodie",
+        "topColor": "#1E222D",
+        "topEmblem": "star",
+        "bottomStyle": "baggy_cargo",
+        "bottomColor": "#232834",
+        "shoeColor": "#FFFFFF",
+        "accessory": "none",
+        "expression": "neutral"
+      },
+      "ownedItems": [
+        "leo_star",
+        "maya_bow",
+        "noah_crown",
+        "chloe_beats"
+      ],
+      "fishInventory": [],
+      "friends": [],
+      "discoveredSecrets": [],
+      "stats": {
+        "matchesPlayed": 0,
+        "wins": 0,
+        "teamWins": 0,
+        "bestStreak": 0,
+        "currentStreak": 0,
+        "totalMinigameCoins": 0
+      },
+      "matchHistory": []
+    },
+    "pw_mx3vfe1j_8vz1y": {
+      "id": "pw_mx3vfe1j_8vz1y",
+      "name": "Explorador_vz1y",
+      "level": 1,
+      "xp": 0,
+      "coins": 180,
+      "avatar": {
+        "basePreset": "leo_star",
+        "skinColor": "#FFE0C6",
+        "hairStyle": "curly_tuft",
+        "hairColor": "#66402B",
+        "topStyle": "hoodie",
+        "topColor": "#1E222D",
+        "topEmblem": "star",
+        "bottomStyle": "baggy_cargo",
+        "bottomColor": "#232834",
+        "shoeColor": "#FFFFFF",
+        "accessory": "none",
+        "expression": "neutral"
+      },
+      "ownedItems": [
+        "leo_star",
+        "maya_bow",
+        "noah_crown",
+        "chloe_beats"
+      ],
+      "fishInventory": [],
+      "friends": [],
+      "discoveredSecrets": [],
+      "stats": {
+        "matchesPlayed": 0,
+        "wins": 0,
+        "teamWins": 0,
+        "bestStreak": 0,
+        "currentStreak": 0,
+        "totalMinigameCoins": 0
+      },
+      "matchHistory": []
+    },
+    "pw_mx3vi4o0_dr6qf": {
+      "id": "pw_mx3vi4o0_dr6qf",
+      "name": "Explorador_r6qf",
+      "level": 1,
+      "xp": 0,
+      "coins": 180,
+      "avatar": {
+        "basePreset": "leo_star",
+        "skinColor": "#FFE0C6",
+        "hairStyle": "curly_tuft",
+        "hairColor": "#66402B",
+        "topStyle": "hoodie",
+        "topColor": "#1E222D",
+        "topEmblem": "star",
+        "bottomStyle": "baggy_cargo",
+        "bottomColor": "#232834",
+        "shoeColor": "#FFFFFF",
+        "accessory": "none",
+        "expression": "neutral"
+      },
+      "ownedItems": [
+        "leo_star",
+        "maya_bow",
+        "noah_crown",
+        "chloe_beats"
+      ],
+      "fishInventory": [],
+      "friends": [],
+      "discoveredSecrets": [],
+      "stats": {
+        "matchesPlayed": 0,
+        "wins": 0,
+        "teamWins": 0,
+        "bestStreak": 0,
+        "currentStreak": 0,
+        "totalMinigameCoins": 0
+      },
+      "matchHistory": []
+    },
+    "pw_mx3vkcb9_etz8w": {
+      "id": "pw_mx3vkcb9_etz8w",
+      "name": "Explorador_tz8w",
+      "level": 1,
+      "xp": 0,
+      "coins": 180,
+      "avatar": {
+        "basePreset": "leo_star",
+        "skinColor": "#FFE0C6",
+        "hairStyle": "curly_tuft",
+        "hairColor": "#66402B",
+        "topStyle": "hoodie",
+        "topColor": "#1E222D",
+        "topEmblem": "star",
+        "bottomStyle": "baggy_cargo",
+        "bottomColor": "#232834",
+        "shoeColor": "#FFFFFF",
+        "accessory": "none",
+        "expression": "neutral"
+      },
+      "ownedItems": [
+        "leo_star",
+        "maya_bow",
+        "noah_crown",
+        "chloe_beats"
+      ],
+      "fishInventory": [],
+      "friends": [],
+      "discoveredSecrets": [],
+      "stats": {
+        "matchesPlayed": 0,
+        "wins": 0,
+        "teamWins": 0,
+        "bestStreak": 0,
+        "currentStreak": 0,
+        "totalMinigameCoins": 0
+      },
+      "matchHistory": []
+    }
+  },
+  "paintings": [
+    {
+      "id": "starter_island",
+      "authorId": "system_artist",
+      "authorName": "Maya",
+      "title": "Cachoeira do Sol",
+      "dataUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22256%22%20height%3D%22192%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%220%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%237dd3fc%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23fef08a%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22256%22%20height%3D%22192%22%20fill%3D%22url(%23g)%22%2F%3E%3Ccircle%20cx%3D%22195%22%20cy%3D%2252%22%20r%3D%2224%22%20fill%3D%22%23fde047%22%2F%3E%3Cpath%20d%3D%22M0%20140%20Q64%20115%20128%20140%20T256%20135%20L256%20192%20L0%20192%20Z%22%20fill%3D%22%234ade80%22%2F%3E%3Cpath%20d%3D%22M75%20135%20Q128%20100%20180%20135%20Z%22%20fill%3D%22%2338bdf8%22%2F%3E%3C%2Fsvg%3E",
+      "shared": true,
+      "likes": 12,
+      "createdAt": 1795956774893
+    },
+    {
+      "id": "starter_smile",
+      "authorId": "system_artist",
+      "authorName": "Leo",
+      "title": "Amigo Feliz",
+      "dataUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22256%22%20height%3D%22192%22%3E%3Crect%20width%3D%22256%22%20height%3D%22192%22%20fill%3D%22%23fdf2f8%22%2F%3E%3Ccircle%20cx%3D%22128%22%20cy%3D%2296%22%20r%3D%2256%22%20fill%3D%22%23f9a8d4%22%2F%3E%3Ccircle%20cx%3D%22108%22%20cy%3D%2286%22%20r%3D%228%22%20fill%3D%22%231e293b%22%2F%3E%3Ccircle%20cx%3D%22148%22%20cy%3D%2286%22%20r%3D%228%22%20fill%3D%22%231e293b%22%2F%3E%3Cpath%20d%3D%22M108%20114%20Q128%20130%20148%20114%22%20stroke%3D%22%231e293b%22%20stroke-width%3D%226%22%20fill%3D%22none%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fsvg%3E",
+      "shared": true,
+      "likes": 9,
+      "createdAt": 1795999974893
+    }
+  ]
+}

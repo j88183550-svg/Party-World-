@@ -1,0 +1,6 @@
+{
+  "name": "Party World",
+  "description": "A vibrant 3D social multiplayer universe with a floating sky island, custom stylized characters, fishing, painting, and party minigames.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
